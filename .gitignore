@@ -1,0 +1,12 @@
+# H2 database files (contains user data - do not publish)
+teams-backend/data/
+data/
+
+# Build outputs
+teams-backend/target/
+teams-frontend/node_modules/
+teams-frontend/dist/
+
+# IDE
+.idea/
+.vscode/
